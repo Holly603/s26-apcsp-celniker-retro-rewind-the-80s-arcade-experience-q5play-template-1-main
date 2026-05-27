@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="icon" href="favicon.png">
+	<title>Grinch Gift Grab - 80s Arcade</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+	<style>
+		html, body {
+			background-color: #05060f;
+			margin: 0;
+			padding: 0;
+			overflow: hidden;
+			overscroll-behavior: none;
+			height: 100%;
+			font-family: 'Press Start 2P', monospace;
+		}
+		main {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			width: 100vw;
+			height: 100vh;
+		}
+		canvas {
+			display: block !important;
+			width: 800px !important;
+			height: 600px !important;
+			border: 3px solid #01346B;
+			border-radius: 6px;
+		}
+	</style>
+</head>
+
+<body>
+	<main></main>
+
+	<!-- ONLINE LINKS (use when NOT in a GitHub Codespace) -->
+	<!--
+  <script type="module" src="https://q5js.org/q5.js"></script>
+  <script type="importmap">
+    { "imports": {
+      "box2d3-wasm": "https://q5play.org/Box2D.deluxe.mjs"
+    } }
+  </script>
+  <script type="module" src="https://q5play.org/q5play.js"></script>
+  -->
+
+	<!-- OFFLINE LINKS (use in GitHub Codespace — node_modules already installed) -->
+	<script type="module" src="/node_modules/q5/q5.js"></script>
+	<script type="importmap">
+    { "imports": {
+      "box2d3-wasm": "/node_modules/box2d3-wasm/build/dist/es/deluxe/Box2D.deluxe.mjs"
+    } }
+  </script>
+	<script type="module" src="/node_modules/q5play/q5play.js"></script>
+
+	<!-- YOUR SKETCH -->
+	<script type="module" src="sketch.js"></script>
+</body>
+
+</html>
